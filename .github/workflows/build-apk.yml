@@ -13,6 +13,11 @@ on:
 permissions:
   contents: read
 
+# Cancel superseded branch/PR runs; never cancel tag release builds.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ !startsWith(github.ref, 'refs/tags/') }}
+
 # Actions are pinned to commit SHAs, not floating major tags. A major tag is a
 # mutable ref: whoever controls the action repository can retag it and change
 # what runs in CI. Dependabot (.github/dependabot.yml) moves these forward.
@@ -118,7 +123,7 @@ jobs:
         env:
           KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
         run: |
-          echo "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/release.jks"
+          (umask 077 && echo "$KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/release.jks")
 
       - name: Build signed release APK
         env:

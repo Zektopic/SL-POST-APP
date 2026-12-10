@@ -225,7 +225,7 @@ function enhanceCarousel() {
   $all('.item', carousel).forEach(function (item) {
     var link = $1('a.btn', item);
     var href = link ? (link.getAttribute('href') || '').trim() : '';
-    if (!/^(https?:\/\/|\/)/i.test(href)) return;
+    if (!/^(https?:\/\/|\/(?!\/))/i.test(href)) return;
     var img = $1('img.slider-image', item);
     if (!img) return;
     img.style.cursor = 'pointer';
