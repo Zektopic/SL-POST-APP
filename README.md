@@ -104,3 +104,15 @@ push and pull request. Pushing a `v*` tag additionally builds and publishes a
 Debug APKs are CI artifacts only and are never published — they are debuggable
 and signed with a throwaway key. See [docs/RELEASING.md](docs/RELEASING.md) for
 keystore setup and the required repository secrets.
+
+## Security
+
+See [`SECURITY.md`](SECURITY.md) for supported versions and private vulnerability reporting. Do not open public issues for vulnerabilities.
+
+## Contributing
+
+Issues and pull requests are welcome. Keep changes focused, describe testing, and avoid committing generated/build artifacts or secrets.
+
+## License
+
+No license has been specified yet. Until the owner adds a `LICENSE` file, all rights are reserved — please open an issue before reusing code. *(Adding a LICENSE (e.g. MIT) is recommended as a follow-up owner decision; this PR does not choose a license for you.)*
