@@ -10,11 +10,16 @@
 .cxx
 local.properties
 
-# Signing material - must never be committed (see docs/RELEASING.md)
+# Signing material and release artifacts - must never be committed (see docs/RELEASING.md)
 *.jks
 *.keystore
 *.p12
 *.aab
+*.apk
+
+# Local environment files
+.env
+.env.*
 
 # Local build logs - capture these as CI artifacts instead
 build_output*.txt
