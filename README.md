@@ -1,5 +1,9 @@
 # SL Post Stamps — Android WebView wrapper
 
+[![Build APK](https://github.com/Zektopic/SL-POST-APP/actions/workflows/build-apk.yml/badge.svg)](https://github.com/Zektopic/SL-POST-APP/actions/workflows/build-apk.yml)
+![Android API 24+](https://img.shields.io/badge/Android-API%2024%2B-3DDC84?logo=android&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-JVM%2017-7F52FF?logo=kotlin&logoColor=white)
+
 An Android wrapper around the [Sri Lanka Philatelic Bureau storefront](https://stamps.slpost.gov.lk/).
 The site is rendered in a `WebView`; the app supplies native chrome (toolbar,
 bottom navigation, drawer) and injects CSS and JavaScript to adapt the desktop
@@ -115,4 +119,4 @@ Issues and pull requests are welcome. Keep changes focused, describe testing, an
 
 ## License
 
-No license has been specified yet. Until the owner adds a `LICENSE` file, all rights are reserved — please open an issue before reusing code. *(Adding a LICENSE (e.g. MIT) is recommended as a follow-up owner decision; this PR does not choose a license for you.)*
+No license has been specified yet. Until a `LICENSE` file is added, all rights are reserved — please open an issue before reusing code.
